@@ -15,7 +15,7 @@ Download and build the latest version of Nutch trunk (in a separate terminal).
 5. ./bin/nutch startserver
 
 ## Get your Nutch-Python script going ##
-
+```python
     from nutch.nutch import Nutch
     from nutch.nutch import SeedClient
     from nutch.nutch import Server
@@ -34,3 +34,4 @@ Download and build the latest version of Nutch trunk (in a separate terminal).
         job = cc.progress() # gets the current job if no progress, else iterates and makes progress
         if job == None:
             break
+```
